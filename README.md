@@ -17,3 +17,14 @@ A digital electronics project that unlocks only when the correct 4-bit combinati
 
 ## Concepts Used
 Boolean algebra, logic gates, combinational circuits, and truth-table based design.
+## How It Works
+
+1. The user sets a 4-bit code using the input switches.
+2. Logic gates compare each input bit with the preset combination.
+3. Only when all four bits match does the output activate, indicating the lock is open.
+4. Any incorrect bit keeps the output off, so the lock stays closed.
+
+## Future Improvements
+
+- Add a keypad input and a display for easier code entry
+- Add an alarm output after repeated incorrect attempts
