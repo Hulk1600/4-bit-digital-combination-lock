@@ -28,3 +28,10 @@ Boolean algebra, logic gates, combinational circuits, and truth-table based desi
 
 - Add a keypad input and a display for easier code entry
 - Add an alarm output after repeated incorrect attempts
+
+## Testing Checklist
+
+- Verify the preset combination activates the output indicator.
+- Change one input bit at a time and confirm the lock stays closed for every incorrect combination.
+- Check for loose breadboard connections and confirm the regulated supply voltage before blaming the logic.
+- Record the tested combinations in a truth table when demonstrating the project.
